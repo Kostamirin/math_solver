@@ -14,8 +14,12 @@ using namespace std;
 class Problem
 {
 public:
-    string main;
+    Problem();
+    ~Problem();
+    string Input;
 
+private:
+    const char chars = {};
 
 };
 

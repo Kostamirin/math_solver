@@ -4,4 +4,3 @@
 
 #include "Problem.h"
 
-Problem::
